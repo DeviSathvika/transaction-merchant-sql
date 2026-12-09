@@ -1,0 +1,2 @@
+INSERT INTO merchants VALUES (1,'Alpha Retail','Retail'),(2,'Beta Foods','Food'),(3,'Gamma Tech','Electronics'),(4,'Delta Books','Retail');
+INSERT INTO txns VALUES (1,1,650000,'2026-11-01','SUCCESS'),(2,1,450000,'2026-11-02','SUCCESS'),(3,2,2000,'2026-11-02','FAILED'),(4,2,5000,'2026-11-03','SUCCESS'),(5,3,9000,'2026-11-03',NULL),(6,3,12000,'2026-11-04','PENDING'),(7,3,15000,'2026-11-04','SUCCESS');
